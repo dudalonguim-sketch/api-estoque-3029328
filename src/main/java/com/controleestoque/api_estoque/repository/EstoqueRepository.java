@@ -7,3 +7,4 @@ import com.controleestoque.api_estoque.model.Estoque;
 @Repository
 public interface EstoqueRepository extends JpaRepository<Estoque, Long> {
 }
+

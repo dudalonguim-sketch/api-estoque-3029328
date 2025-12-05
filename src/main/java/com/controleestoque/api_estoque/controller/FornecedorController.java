@@ -13,7 +13,7 @@ import lombok.RequiredArgsConstructor;
 @RequestMapping("/api/fornecedores")
 @RequiredArgsConstructor
 public class FornecedorController {
-
+    
     private final FornecedorRepository fornecedorRepository;
 
     @GetMapping

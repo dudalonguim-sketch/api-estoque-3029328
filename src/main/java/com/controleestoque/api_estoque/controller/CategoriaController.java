@@ -13,7 +13,7 @@ import java.util.List;
 @RequestMapping("/api/categorias") 
 @RequiredArgsConstructor 
 public class CategoriaController {
-
+    
     private final CategoriaRepository categoriaRepository;
 
     @GetMapping

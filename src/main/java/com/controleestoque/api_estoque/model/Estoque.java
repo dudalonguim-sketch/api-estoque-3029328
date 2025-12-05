@@ -9,7 +9,7 @@ public class Estoque {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
+    
     private Integer quantidade;
 
     @OneToOne(fetch = FetchType.LAZY)
